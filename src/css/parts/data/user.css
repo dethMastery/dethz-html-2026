@@ -141,6 +141,13 @@
 }
 
 @media only screen and (max-width: 768px) {
+  #user-container {
+    min-height: 100dvh;
+    height: auto !important;
+
+    margin-top: 4rem;
+  }
+
   #user-data {
     flex-direction: column;
   }

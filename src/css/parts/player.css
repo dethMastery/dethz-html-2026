@@ -77,10 +77,19 @@
       }
     }
   }
+}
 
-  @media only screen and (max-width: 700px) {
-    div.cover-img {
-      width: 100px;
+@media only screen and (max-width: 768px) {
+  #discord-status {
+    .spotify {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      div.song-data {
+        width: calc(18rem);
+      }
     }
   }
 }

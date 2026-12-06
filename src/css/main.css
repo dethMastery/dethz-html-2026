@@ -2,23 +2,25 @@
 @import url(https://fonts.googleapis.com/css?family=Fira+Code:300,regular,500,600,700);
 @import url(https://fonts.googleapis.com/css?family=IBM+Plex+Sans+Thai:100,200,300,regular,500,600,700);
 
-@import url('/src/css/colors/catppuccin.css');
-@import url('/src/css/parts/toggler.css');
+@import url("/src/css/colors/catppuccin.css");
+@import url("/src/css/parts/toggler.css");
 
-@import url('/src/css/ascii.css');
+@import url("/src/css/navbar.css");
 
-@import url('/src/css/parts/data/user.css');
-@import url('/src/css/parts/data/education.css');
-@import url('/src/css/parts/data/skills.css');
-@import url('/src/css/parts/data/works.css');
-@import url('/src/css/parts/data/contact.css');
+@import url("/src/css/ascii.css");
 
-@import url('/src/css/parts/player.css');
+@import url("/src/css/parts/data/user.css");
+@import url("/src/css/parts/data/education.css");
+@import url("/src/css/parts/data/skills.css");
+@import url("/src/css/parts/data/works.css");
+@import url("/src/css/parts/data/contact.css");
+
+@import url("/src/css/parts/player.css");
 
 * {
-  font-family: 'Fira Sans', 'IBM Plex Sans Thai', sans-serif;
-  
-  transition: all .3s;
+  font-family: "Fira Sans", "IBM Plex Sans Thai", sans-serif;
+
+  transition: all 0.3s;
 }
 
 body {
@@ -37,21 +39,26 @@ body {
   position: relative;
 }
 
-.backdrop, .container {
+.backdrop,
+.container {
   width: 100%;
   height: 100dvh;
 }
 
 .backdrop {
   background: linear-gradient(to right bottom, transparent, var(--ctp-base));
-  backdrop-filter: blur(.45rem);
+  backdrop-filter: blur(0.45rem);
   position: absolute;
   left: 0;
   top: 0;
   z-index: 9;
 
   html[data-theme="latte"] & {
-    background: linear-gradient(to right bottom, transparent, var(--ctp-subtext1));
+    background: linear-gradient(
+      to right bottom,
+      transparent,
+      var(--ctp-subtext1)
+    );
   }
 }
 
@@ -102,7 +109,7 @@ body {
 
 .card {
   background: var(--ctp-base);
-  padding: .5rem;
+  padding: 0.5rem;
 
   display: flex;
   flex-direction: column;
@@ -111,7 +118,7 @@ body {
   p {
     width: 100%;
     margin: 0;
-    
+
     &.floor {
       text-align: left;
     }
@@ -169,7 +176,7 @@ body {
     color: var(--ctp-text);
 
     &:hover {
-      opacity: .6;
+      opacity: 0.6;
       color: var(--ctp-blue);
     }
   }

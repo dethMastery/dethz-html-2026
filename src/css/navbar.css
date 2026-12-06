@@ -1,0 +1,64 @@
+#navbar {
+  width: 100%;
+
+  background: var(--ctp-crust);
+
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 3000;
+
+  display: flex;
+  justify-content: center;
+
+  .nav-contiainer {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+
+    a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      padding: .5rem;
+      background: transparent;
+      color: var(--ctp-text);
+
+      height: 50px;
+
+      &:hover {
+        opacity: .8;
+        background: var(--ctp-accent);
+        color: var(--ctp-crust);
+      }
+    }
+
+    .left, .right {
+      display: flex;
+      align-items: center;
+    }
+
+    .left {
+      justify-content: start;
+
+      .icon-home {
+        width: 50px;
+        aspect-ratio: 1/1;
+
+        background: url('/favicon.png');
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        background-size: contain !important;
+      }
+    }
+
+    .right {
+      justify-content: end;
+
+      .active {
+        background: var(--ctp-accent);
+      }
+    }
+  }
+}

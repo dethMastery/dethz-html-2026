@@ -26,8 +26,9 @@
       color: var(--ctp-text);
 
       height: 50px;
+      text-decoration: none;
 
-      &:hover {
+      &:hover, &.active {
         opacity: .8;
         background: var(--ctp-accent);
         color: var(--ctp-crust);
@@ -55,10 +56,6 @@
 
     .right {
       justify-content: end;
-
-      .active {
-        background: var(--ctp-accent);
-      }
     }
   }
 }

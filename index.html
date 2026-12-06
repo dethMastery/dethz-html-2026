@@ -16,18 +16,18 @@
     <video src="/src/video/output.webm" loop autoplay muted playsinline></video>
     <pre class="ascii-art" aria-hidden="true"></pre>
 
-    <div class="backdrop hidden hide"></div>
+    <div class="hidden backdrop hide"></div>
 
-    <div class="container hidden hide">
+    <div class="hidden container hide">
       <div id="user-container">
         <div id="user-data" class="hidden hide"></div>
 
         <div id="user-detail" class="hidden hide"></div>
       </div>
-      
+
       <div id="navbar"></div>
 
-      <div class="inner-container hidden hide">
+      <div class="hidden inner-container hide">
         <div id="user-edu"></div>
         <div id="user-skill"></div>
         <div id="user-works"></div>
@@ -39,7 +39,7 @@
             <p>Feel free to reach out via email or any social platform. I’d love to hear from you!</p>
 
             <div class="link-container">
-              <a id="email" href="mailto:[EMAIL_ADDRESS]"><img src="/src/img/mail.svg" alt="mail-logo" /></a>
+              <a id="email" href="mailto:pinyoworapot@suphakit.net"><img src="/src/img/mail.svg" alt="mail-logo" /></a>
             </div>
           </div>
         </div>
@@ -92,8 +92,7 @@
   <script src="/src/js/switcher.js"></script>
   <script src="/src/js/bg-mode.js"></script>
   <script src="/src/js/ascii.js"></script>
-  
-  <script src="/src/js/navbar.js"></script>
+
 
   <script src="/src/js/libs/jspdf.umd.min.js"></script>
   <script src="/src/js/libs/sarabun.js"></script>
@@ -103,7 +102,6 @@
   <script src="/src/js/data/contact.js"></script>
   <script src="/src/js/data/education.js"></script>
   <script src="/src/js/data/skill.js"></script>
-  <script src="/src/js/data/works.js"></script>
 
   <!-- Socket -->
   <script src="/src/js/socket/components.js"></script>
@@ -111,7 +109,9 @@
 
   <!-- animation & loader -->
   <script src="/src/js/animation.js"></script>
-  <script src="/src/js/loader.js"></script>
+  <script src="/src/js/loader/navbar.js"></script>
+  <script src="/src/js/loader/footer.js"></script>
+  <script src="/src/js/loader/index.js"></script>
   <script src="/src/js/pdfLoader.js"></script>
 </body>
 

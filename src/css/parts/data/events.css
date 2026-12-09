@@ -1,0 +1,255 @@
+#user-events {
+  width: 100%;
+  max-width: min(80rem, 92vw);
+  /* margin: auto 0; */
+  padding: 3rem 1.5rem;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-top: 0;
+    padding: .5rem 2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+    letter-spacing: 0.5px;
+    
+    color: var(--ctp-text);
+    background: var(--ctp-crust);
+  }
+
+  .events-container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex: 0 0 33%; 
+    gap: 1.5rem;
+
+    justify-content: center;
+    /* align-items: center; */
+
+    .event-container {
+      width: 18rem;
+      /* padding: 1rem; */
+
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+
+      background: rgba(var(--ctp-mantle-rgb), .5);
+      color: var(--ctp-text);
+
+      text-decoration: none;
+
+      * {
+        margin: 0;
+      }
+
+      div.banner {
+        width: 100%;
+        aspect-ratio: 21/9;
+
+        background-position: center !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+      }
+
+      div.event-content {
+        padding: 1rem;
+        padding-top: .5rem !important;
+
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+
+        p.desp {
+          opacity: .8;
+        }
+      }
+
+      &:hover {
+        opacity: .8;
+
+        div.banner {
+          opacity: .6;
+        }
+
+        p.desp {
+          opacity: .5;
+        }
+      }
+    }
+  }
+}
+
+#user-events-contents {
+  width: 100%;
+  max-width: min(80rem, 92vw);
+  padding: 0 1.5rem;
+  /* padding-top: 0 !important; */
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .top-banner {
+    width: 100%;
+    aspect-ratio: 3/1;
+    flex-shrink: 0;
+
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+
+    .overlay {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(var(--ctp-mantle-rgb), .4), var(--ctp-mantle));
+      backdrop-filter: blur(.1rem);
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+
+      * {
+        padding: 0 1rem;
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 4rem;
+        text-align: center;
+      }
+
+      p {
+        font-size: 1.5rem;
+        text-align: center;
+        opacity: .6; 
+      }
+    }
+  }
+
+  .content-container {
+    width: 100%;
+    flex: 1 0 auto;
+    padding-bottom: 1.5rem;
+    box-sizing: border-box;
+    
+    background: rgba(var(--ctp-mantle-rgb), .4);
+    backdrop-filter: blur(.25rem);
+
+    .certs {
+      width: calc(100% - 2rem);
+      display: flex;
+      justify-content: end;
+      background: rgba(var(--ctp-mantle-rgb), .25);
+      backdrop-filter: blur(.5rem);
+      padding: 1rem;
+
+      #cert-btn {
+        background: var(--ctp-accent);
+        color: var(--ctp-crust);
+        border: 0;
+        padding: .5rem 1rem;
+
+        &:hover {
+          opacity: .75;
+          cursor: pointer;
+        }
+      }
+    }
+
+    p.content {
+      padding: .5rem 2rem;
+      margin: 2rem 0;
+      font-size: 18px;
+    }
+
+    .image-container {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .5rem;
+
+      img {
+        width: 70%;
+      }
+    }
+  }
+}
+
+#certs-contents {
+  #certs-bg {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+
+    width: 100% !important;
+    height: 100dvh !important;
+
+    background: rgba(var(--ctp-crust-rgb), .4);
+    backdrop-filter: blur(.5rem);
+    
+    z-index: 4000;
+  }
+
+  #certs-modal {
+    position: fixed !important;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 4001;
+
+    width: 60%;
+
+    background: var(--ctp-base);
+
+    padding: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+
+    .controller {
+      width: 100%;
+      display: flex;
+      justify-content: end;
+
+      #close-modal {
+        font-size: 1.75rem;
+        border: 0;
+        background: transparent;
+        color: var(--ctp-text);
+
+        &:hover {
+          opacity: .75;
+          cursor: pointer;
+        }
+      }
+    }
+
+    hr {
+      width: 100%;
+      opacity: .6;
+    }
+
+    .certificate-image {
+      width: 80%;
+      aspect-ratio: 1.414/1;
+      
+      background-position: center !important;
+      background-size: cover !important;
+      background-repeat: no-repeat !important;
+    }
+  }
+}

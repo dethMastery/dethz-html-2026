@@ -20,8 +20,6 @@ const pathname =
       : window.location.pathname
     : "/";
 
-console.log(pathname);
-
 const navItem = () => {
   const template = (data) => {
     return `<a href="${pathname === data.target ? "#" : data.target}" class="${pathname === data.target ? "active" : ""}">

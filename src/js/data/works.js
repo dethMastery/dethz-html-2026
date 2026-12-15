@@ -41,6 +41,14 @@ const works = [
     lang: "TypeScript, Bun, Hono, React.js, Vite.js, Nitro",
     desp: "A lightweight, self-hosted donation platform with a focus on speed, simplicity and extensibility.",
   },
+  {
+    id: 7,
+    name: "Dee Mai",
+    link: "https://github.com/dethMastery/dee-mai",
+    lang: "TypeScript, React.js, Tanstack",
+    desp: "ไม่รู้อะไร ก็แค่ตั้งคำถามแล้วสุ่มเอาก็พอแล้วป่ะ",
+
+  }
 ];
 
 const workLoader = () => {

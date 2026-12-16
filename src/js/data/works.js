@@ -43,9 +43,16 @@ const works = [
   },
   {
     id: 7,
+    name: "dethz-crawler",
+    link: "https://github.com/dethMastery/dethz-crawler",
+    lang: "TypeScript, Bun",
+    desp: "just a crawler for pulling skills and rules",
+  },
+  {
+    id: 8,
     name: "Dee Mai",
     link: "https://github.com/dethMastery/dee-mai",
-    lang: "TypeScript, React.js, Tanstack",
+    lang: "TypeScript, React.js, Tanstack, Bun",
     desp: "ไม่รู้อะไร ก็แค่ตั้งคำถามแล้วสุ่มเอาก็พอแล้วป่ะ",
 
   }
